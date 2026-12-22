@@ -1,0 +1,16 @@
+# Datasets & model weights
+datasets/*
+!datasets/.gitkeep
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+outputs/
+checkpoints/
+wandb/
+swanlog/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

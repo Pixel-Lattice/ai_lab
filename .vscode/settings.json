@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "D:\\conda-envs\\dl\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "files.encoding": "utf8",
+  "jupyter.askForKernelRestart": false,
+  "terminal.integrated.env.windows": {
+    "PYTHONUTF8": "1",
+    "NO_ALBUMENTATIONS_UPDATE": "1",
+    "HF_HOME": "D:\\hf_cache",
+    "HF_ENDPOINT": "https://hf-mirror.com"
+  }
+}
