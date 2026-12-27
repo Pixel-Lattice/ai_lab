@@ -41,7 +41,7 @@ messages = [
 
 #打包成张量送进显卡
 text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
-image_inputs, video_inputs = process_vision_info(messages)
+image_inputs, video_inputs = process_vision_info(messages) # type: ignore
 inputs = processor(
     text = [text],
     images = image_inputs,
@@ -53,7 +53,7 @@ inputs = processor(
 print("2. 正在看图思考中...")
 t1 = time.time()
 with torch.no_grad():
-    generated_ids = model.generate(**inputs, max_new_tokens=128)
+    generated_ids = model.generate(**inputs, max_new_tokens=128)# type: ignore
 
 new_tokens = [out[len(inp):] for inp, out in zip(inputs.input_ids, generated_ids)]
 answer = processor.batch_decode(new_tokens, skip_special_tokens=True)[0]
